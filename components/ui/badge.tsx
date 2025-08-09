@@ -1,0 +1,3 @@
+import * as React from 'react'; import { cn } from '@/lib/utils'
+function Badge({ className, variant = 'default', ...props }: React.HTMLAttributes<HTMLDivElement> & { variant?: 'default' | 'secondary' }) { const variants = { default:'bg-black text-white', secondary:'bg-neutral-100 text-neutral-900' }; return <div className={cn('inline-flex items-center rounded-full px-2.5 py-1 text-xs', variants[variant], className)} {...props} /> }
+export { Badge }
